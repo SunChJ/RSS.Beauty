@@ -14,3 +14,28 @@
 [data-shade='925']:where(.dark, .dark *) {
   --ui-border-color: #383838;
 }
+
+/* RSS.Beauty special-case: long-form Substack/HTML content */
+.rss-entry-body {
+  color: theme(colors.gray.100);
+}
+
+.rss-entry-body :is(p, li, blockquote, td, th, div, span) {
+  color: inherit;
+}
+
+.rss-entry-body :is(h1, h2, h3, h4, h5, h6) {
+  color: theme(colors.white);
+}
+
+.rss-entry-body a {
+  color: theme(colors.amber.300);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.rss-entry-body code,
+.rss-entry-body pre {
+  color: theme(colors.gray.100);
+  background: theme(colors.gray.900);
+}
